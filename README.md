@@ -21,7 +21,7 @@ The model learns word sequences from text data and predicts the most likely next
 - Text generation
 
 ## Model Architecture
-
+```
 Input Sequence
 
     ↓
@@ -43,7 +43,7 @@ Fully Connected Layer
     ↓
 
 Vocabulary Prediction
-
+```
 ## Technologies Used
 
 - Python
